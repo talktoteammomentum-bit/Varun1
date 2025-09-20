@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Varun AI",
+    "slug": "varun-ai-app-2024",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0D47A1"
+      }
+    }
+  }
+}
